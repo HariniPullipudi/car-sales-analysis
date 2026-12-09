@@ -1,5 +1,4 @@
 # car-sales-analysis
-# Car Sales Analysis
 
 ## Project Overview
 This project focuses on analyzing car sales data using Excel to identify sales trends and gain meaningful business insights.
